@@ -8,7 +8,7 @@ import org.springframework.web.reactive.function.client.WebClient;
 public class DuckWebClientConfig {
 
     @Bean
-    public WebClient duckWebClient(WebClient.Builder builder) {
+    public WebClient duckWebClientv2(WebClient.Builder builder) {
         return builder
                 .baseUrl("https://random-d.uk/api/v2/random")
                 .build();
